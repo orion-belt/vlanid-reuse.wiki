@@ -7,3 +7,4 @@ Welcome to the vlanid-reuse wiki!
 * Openflow  <br/>
 `sudo apt-get install libboost-all-dev` <br/>
 `sudo apt-get install libxml2-dev libxslt-dev` </br>
+`cp vlanid-reuse/topo.cc ns-allinone-3.29/ns-3.29/scratch/`
