@@ -10,3 +10,7 @@ Welcome to the vlanid-reuse wiki!
 
 #### VLAN reuse script
 `cp vlanid-reuse/topo.cc ns-allinone-3.29/ns-3.29/scratch/`
+
+#### VLANID Reuse algo
+`sudo apt install python3-pip`
+` pip3 install termcolor`
